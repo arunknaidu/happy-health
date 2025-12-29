@@ -1,0 +1,60 @@
+# Frappe Bench .gitignore
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Sites
+sites/*
+!sites/apps.txt
+!sites/common_site_config.json
+!sites/assets
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp/Test files
+*.tmp
+.tmp/
+temp_*.js
+temp_*.py
+test_*.py
+force_rebuild_*.py
+setup_*.py
+update_*.py
+webhook_server.py
+grafana_*.json
+grafana_*.md
+*.sh
+patches.txt
+install_*.py
