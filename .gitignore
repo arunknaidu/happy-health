@@ -17,10 +17,7 @@ ENV/
 .venv
 
 # Sites
-sites/*
-!sites/apps.txt
-!sites/common_site_config.json
-!sites/assets
+sites/
 
 # Logs
 logs/
